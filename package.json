@@ -1,0 +1,19 @@
+{
+  "name": "swe311-lab01",
+  "version": "1.0.0",
+  "description": "SWE311 Lab 1.1: License Compliance Audit and SPDX Integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "audit": "npx license-checker --summary",
+    "verify:spdx": "grep -rn \"SPDX-License-Identifier\" . --include=*.js --exclude-dir=node_modules",
+    "test": "node test/spdx.test.js"
+  },
+  "author": "Nasirudeen Aisha Annie",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "express": "^5.3.0",
+    "lodash": "^4.18.1",
+    "mysql2": "^3.27.0"
+  }
+}

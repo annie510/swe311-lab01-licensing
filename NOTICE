@@ -32,8 +32,7 @@ is the copyright of its respective owners and is used under the terms listed.
   mysql2   3.27.0  MIT License
 
 Transitive dependencies: 72 packages, all under MIT, ISC, Apache-2.0 or
-BSD-3-Clause. The complete per-package list, with versions and license
-identifiers, is in license-audit-full.txt.
+BSD-3-Clause. The license summary is in LICENSE_AUDIT.md.
 
 No component in this dependency tree is licensed under the GPL, AGPL, LGPL,
 SSPL, MPL, EPL or CDDL.
